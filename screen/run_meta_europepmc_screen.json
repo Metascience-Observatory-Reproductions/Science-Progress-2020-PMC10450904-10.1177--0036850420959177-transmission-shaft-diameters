@@ -1,0 +1,83 @@
+{
+  "component": "rng_track",
+  "kind": "rng_track",
+  "analysed_at": "2026-11-14T22:25:30+00:00",
+  "analysed_at_source": "recorded",
+  "rngdetect_version": "0.1.0",
+  "code_sha256": "4eba3c40c4f424c7",
+  "index": {
+    "n_streams": 5549,
+    "n_seeds": 1105,
+    "stream_specs": [
+      "matlab:normal",
+      "matlab_v4:normal",
+      "matlab_v4:uniform",
+      "matlab_v5:normal",
+      "matlab_v5:uniform",
+      "numpy_legacy:normal:even",
+      "numpy_legacy:normal:even:w1",
+      "numpy_legacy:normal:odd",
+      "numpy_legacy:normal:odd:w1",
+      "numpy_legacy:uniform",
+      "numpy_legacy:uniform:w1",
+      "numpy_mt19937:normal",
+      "numpy_mt19937:uniform",
+      "numpy_pcg64:normal",
+      "numpy_pcg64:uniform",
+      "python_random:normal:even",
+      "python_random:normal:even:w1",
+      "python_random:normal:normalvariate",
+      "python_random:normal:odd",
+      "python_random:normal:odd:w1",
+      "python_random:uniform",
+      "python_random:uniform:w1",
+      "r_mt:normal:even",
+      "r_mt:normal:odd",
+      "r_mt:uniform",
+      "stata_kiss32:normal:invnormal",
+      "stata_kiss32:uniform",
+      "stata_mt64:normal:invnormal",
+      "stata_mt64:uniform"
+    ],
+    "raw_length": 16000,
+    "fingerprint_sha256": "01d26018f51ffd76"
+  },
+  "options": {
+    "margin_bits": 38.53,
+    "gpu": true,
+    "jobs": 8,
+    "index": "/home/dan/.cache/rngdetect/index_delta_full",
+    "n_streams": 5549,
+    "corpus": "/media/dan/data/metascience_datasets/datasets/europepmc_oa_fulltext-xml_2026-07-25"
+  },
+  "inputs": [
+    {
+      "file": "10.1177--0036850420959177.xml",
+      "sha256": "55f22d5de7039a8a49f27e2e5ade195ec656baee72cba3c164940b159220c717",
+      "analysed_at": "2026-11-14T22:25:30+00:00",
+      "seconds": null,
+      "error": null,
+      "n_sequences": 20,
+      "n_tested": 20,
+      "sequence_stats": {
+        "jats_table": {
+          "n_ge_8": 20,
+          "tables": 7
+        }
+      },
+      "inventory": {
+        "tables": 7
+      },
+      "n_hits_all_tiers": 10
+    }
+  ],
+  "n_findings": 1,
+  "n_tier3_not_filed": 0,
+  "source": {
+    "kind": "europepmc_oa_fulltext_xml",
+    "shard": "PMC10450001_PMC10460000",
+    "pmcid": "PMC10450904",
+    "pmcid_ver": "PMC10450904.1",
+    "doi": "10.1177/0036850420959177"
+  }
+}
