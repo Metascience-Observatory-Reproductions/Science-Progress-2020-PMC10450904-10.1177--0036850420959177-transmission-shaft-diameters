@@ -84,7 +84,7 @@ Run `python replay.py` (NumPy only; it rebuilds MATLAB's `randn` itself). It end
 ## Not explained
 
 - **Four cells** are below the rounded draw by 0.6–0.8 of the last printed digit: row 2/column 8 (published 69.242, draw 69.24279), row 4/column 6 (69.740, 69.74060), row 5/column 4 (70.091, 70.09164), row 8/column 2 (69.362, 69.36271). Each equals the draw truncated to three decimals. No single affine map `a + b·z` reproduces all 100 cells (check 7), so a different mean or SD does not explain them. Possible explanations include a different rounding step for those cells or later editing of those values; this was not tested.
-- **Draws 0–99** (the 100 stream positions before the table) were not found in any other published value by the screen. The screen tested 20 numeric sequences from the paper's 7 tables and flagged only Table 3 (`screen/run_meta_europepmc_screen.json`). 
+- **Draws 0–99** (the 100 stream positions before the table) were not found in any other published value by the screen. The screen tested 20 numeric sequences from the paper's 7 tables and flagged only Table 3 (the screen's run record). 
 - **How the first 100 draws were consumed** (for example by an earlier call) is unknown.
 - **Figure 3** (histogram and fitted curve) was not compared with the table.
 
@@ -167,7 +167,6 @@ cover the rest of the reproduction.
 | `readme_tables.py` | builds the table above from `compare.csv` |
 | `compare.csv` | published, generated and diff for every cell |
 | `not_reproduced.csv` | the 4 cells that differ from the rounded draw |
-| `screen/run_meta_europepmc_screen.json` | the screen's run record |
 | `requirements.txt` | `numpy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
 | `additional_checks/second_reproduction/` | an independent second reproduction of Table 3, started from the plotted values on page 8 of the PDF (its own `README.md`, `replay.py`, `checks.py`) |
