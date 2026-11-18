@@ -13,6 +13,10 @@
 Jiao Luo, Xintian Liu, Haijie Wang, Xueguang Yu, Xiaobing Yang. "Tolerance analysis for automobile transmission shaft based on minimum cost and reliability target." *Science Progress* 103(4), 2020, article 0036850420959177.
 DOI: [10.1177/0036850420959177](https://doi.org/10.1177/0036850420959177) · Europe PMC: [PMC10450904](https://europepmc.org/article/PMC/PMC10450904) (PMID 33023402).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 3, caption "Transmission shaft diameters.", has a single header spanning all ten columns, "Transmission shaft diameters d (mm)", and ten rows of values printed to three decimals (trailing zeros kept, e.g. `70.440`). This repository names the columns `col1`–`col10`.
@@ -179,7 +183,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work is supported by the Program for the Research Fund for National Nature Science Foundation of China (NSFC 51675324)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
