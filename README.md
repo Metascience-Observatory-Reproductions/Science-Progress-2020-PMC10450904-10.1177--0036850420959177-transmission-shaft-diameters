@@ -166,6 +166,7 @@ cover the rest of the reproduction.
 | `screen/run_meta_europepmc_screen.json` | the screen's run record |
 | `requirements.txt` | `numpy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
+| `additional_checks/second_reproduction/` | an independent second reproduction of Table 3, started from the plotted values on page 8 of the PDF (its own `README.md`, `replay.py`, `checks.py`) |
 
 ## Run
 
